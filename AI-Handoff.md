@@ -2,23 +2,25 @@
 
 ## Purpose
 
-This repository contains the public business website for Namita Enterprise, a Pune-based electrical contractor. The goal is to explain the firm's owner-provided license scope, establish its Pune location, and direct visitors to its Google Business Profile and map directions.
+This repository contains the public business website for Namita Enterprise, a Pune-based electrical contractor. The goal is to explain the firm's owner-provided license scope, provide its enquiry email, and show a generalized local area.
 
 ## Business context and content boundaries
 
 - Business name: Namita Enterprise; Marathi listing name: नमिता एंटरप्राइज.
-- Google Business Profile: https://maps.app.goo.gl/HzkLp9QUs9ji294a6
+- A Google Business Profile informed initial address research. Do not link it from the site because it exposes the exact map pin.
 - Listed address: HV7W+C2F, Mahada Colony, MHBoard, Yerawada, Pune, Maharashtra 411006.
 - Enquiries email supplied by the owner: namitaenterprise95@gmail.com.
+- Location preference: keep the written address, but omit exact map coordinates, the business pin, direct profile links, and directions links. The map query is a generalized area around Tridal Nagar/Nagpur Chawl, Yerawada, at zoom 15; label it “Shastri Nagar & Nagpur Chawl” and approximately 2 km. This is not a service-radius claim.
+- Google controls map boundary styling. If a red locality boundary appears, the view should include Nagpur Chawl; do not claim the boundary is custom drawn.
 - The owner states that an electrical contractor license issued by the Government of Maharashtra authorizes Namita Enterprise to perform electrical installation work across all voltage levels in Maharashtra.
 - That license statement has not been independently verified. No license number, copy, expiry date, phone number, or opening hours were supplied.
 - The Google profile showed “temporarily closed” when checked on December 20, 2026. The website intentionally omits that status; confirm it with the owner before changing public content.
 
-Do not invent service categories (such as residential, commercial, or industrial work), project history, customer names, years of experience, certifications, alternative contact details, or license particulars. Use the supplied email for enquiries. Do not make the license summary graphic look like an official government document or seal.
+Do not invent service categories (such as residential, commercial, or industrial work), project history, customer names, years of experience, certifications, alternative contact details, or license particulars. Use the supplied email for enquiries. Do not restore exact coordinates or profile/directions links without the owner's request. Do not make the license summary graphic look like an official government document or seal.
 
 ## Project structure
 
-- `index.html` holds the single-page content, metadata, structured business data, contact links, and Google Maps embed.
+- `index.html` holds the single-page content, metadata, postal-address data, contact links, and generalized Google Maps embed.
 - `styles.css` contains the responsive visual system and layouts.
 - `script.js` controls the mobile navigation menu.
 - `.github/workflows/pages.yml` publishes the repository root to GitHub Pages.
@@ -31,7 +33,7 @@ This is plain HTML, CSS, and JavaScript. There is no package manager, build step
 - The visual system uses a warm off-white background, deep green, and lime accent, with inline SVG artwork rather than external stock images.
 - Preserve responsive behavior, semantic headings, visible keyboard focus, reduced-motion support, and accessible labels.
 - The mobile menu must open from its button and close on Escape or when a navigation link is selected.
-- The map embed and Google links require an internet connection. Do not add a contact form unless a real delivery mechanism is implemented.
+- The generalized map embed requires an internet connection. Do not add a contact form unless a real delivery mechanism is implemented.
 
 ## GitHub Pages and branches
 
