@@ -8,7 +8,7 @@ A responsive, single-page website for Namita Enterprise, a Pune-based electrical
 - **Location:** HV7W+C2F, Mahada Colony, MHBoard, Yerawada, Pune, Maharashtra 411006
 - **Enquiries:** [namitaenterprise95@gmail.com](mailto:namitaenterprise95@gmail.com)
 - **License scope:** The business owner states that a Government of Maharashtra electrical contractor license authorizes electrical installation work across all voltage levels in the state.
-- **Google Business Profile:** [Namita Enterprise](https://maps.app.goo.gl/HzkLp9QUs9ji294a6)
+- **Map display:** Approximate 2 km Yerawada view centered on Tridal Nagar/Nagpur Chawl, labelled for Shastri Nagar and Nagpur Chawl; exact business pin is omitted.
 
 The license statement is based on information supplied by the business owner and has not been independently verified. No license number, phone number, or opening hours were provided, so the site does not invent or display them. The Google profile showed a “temporarily closed” status when checked on December 20, 2026; confirm the current status with the owner before adding it to the site.
 
@@ -29,7 +29,7 @@ Open `index.html` in a browser, or run a local server from the project directory
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`. The embedded map and external Google links require an internet connection.
+Then visit `http://localhost:8000`. The embedded approximate-area map requires an internet connection.
 
 ## Deployment
 
@@ -38,6 +38,8 @@ The public site is hosted with GitHub Pages at [yogiraj-patil.github.io/Namita-E
 ## Content and design guidance
 
 - Keep the site responsive and keyboard accessible; preserve visible focus states and the mobile menu's Escape/link-close behavior.
+- Keep the written address, but do not restore exact map coordinates, pin, directions, or Google Business Profile links without the owner's request.
+- Keep the map generalized around Yerawada to include Shastri Nagar and Nagpur Chawl; do not present its approximate 2 km view as a service-radius claim.
 - Do not add unconfirmed phone numbers, emails, hours, license identifiers, project history, customer names, certifications, or service categories.
 - Do not present the license summary graphic as an official government document or seal.
 - Confirm business details with the owner before changing public claims.
