@@ -34,8 +34,6 @@ Then visit `http://localhost:8000`. The embedded map and external Google links r
 
 The public site is hosted with GitHub Pages at [yogiraj-patil.github.io/Namita-Enterprise](https://yogiraj-patil.github.io/Namita-Enterprise/). Pushes to `main` run the workflow in `.github/workflows/pages.yml` and publish the repository root.
 
-`AI-Handoff.md` is intentionally kept on the separate `ai-handoff` branch and is not part of the deployed `main` branch.
-
 ## Content and design guidance
 
 - Keep the site responsive and keyboard accessible; preserve visible focus states and the mobile menu's Escape/link-close behavior.
