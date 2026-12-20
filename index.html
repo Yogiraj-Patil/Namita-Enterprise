@@ -59,6 +59,7 @@
           <a href="#capabilities">Capabilities</a>
           <a href="#license">License</a>
           <a href="#about">About</a>
+          <a href="#enquiry">Enquiry</a>
           <a href="#location">Location</a>
         </nav>
 
@@ -287,6 +288,55 @@
               </svg>
             </a>
           </div>
+        </div>
+      </section>
+
+      <section class="enquiry-section section-pad" id="enquiry" aria-labelledby="enquiry-title">
+        <div class="container enquiry-layout">
+          <div class="enquiry-copy">
+            <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>Send an enquiry</p>
+            <h2 id="enquiry-title">Tell us about<br><span>your electrical work.</span></h2>
+            <p>Share what you need help with and Namita Enterprise can contact you to discuss the work.</p>
+            <p class="enquiry-copy__email">Prefer email? <a href="mailto:namitaenterprise95@gmail.com">namitaenterprise95@gmail.com</a></p>
+          </div>
+
+          <form class="enquiry-form" action="https://formspree.io/f/xrpkypyl" method="POST" accept-charset="UTF-8">
+            <input type="hidden" name="_subject" value="New enquiry from Namita Enterprise website">
+            <input class="enquiry-form__honeypot" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="enquiry-form__fields">
+              <label class="enquiry-form__field" for="enquiry-name">
+                Your name
+                <input id="enquiry-name" name="name" type="text" autocomplete="name" required>
+              </label>
+              <label class="enquiry-form__field" for="enquiry-email">
+                Email address
+                <input id="enquiry-email" name="email" type="email" autocomplete="email" required>
+              </label>
+              <label class="enquiry-form__field" for="enquiry-phone">
+                Phone number
+                <input id="enquiry-phone" name="phone" type="tel" autocomplete="tel" required>
+              </label>
+            </div>
+
+            <label class="enquiry-form__field" for="enquiry-message">
+              Your enquiry or work details
+              <textarea id="enquiry-message" name="message" rows="5" required></textarea>
+            </label>
+
+            <label class="enquiry-form__consent">
+              <input type="checkbox" name="consent" value="yes" required>
+              <span>I agree that Formspree can process my contact details and enquiry and forward them to Namita Enterprise so they can respond.</span>
+            </label>
+
+            <button class="button button--primary enquiry-form__submit" type="submit">
+              Send enquiry
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h11m0 0-4.5-4.5M15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <p class="enquiry-form__note">Formspree processes this form and forwards submissions to the recipient configured for the account.</p>
+          </form>
         </div>
       </section>
 

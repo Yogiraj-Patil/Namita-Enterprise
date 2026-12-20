@@ -15,12 +15,16 @@ The license statement is based on information supplied by the business owner and
 
 ## Project files
 
-- [`index.html`](./index.html) — page content, metadata, map, and structured business data
+- [`index.html`](./index.html) — page content, enquiry form, metadata, map, and structured business data
 - [`styles.css`](./styles.css) — layout, visual design, and responsive styles
 - [`script.js`](./script.js) — accessible mobile navigation behavior
 - [`.github/workflows/pages.yml`](./.github/workflows/pages.yml) — GitHub Pages deployment workflow
 
-This is a static site: it has no build step, package manager, backend, or enquiry form.
+This is a static site with no build step, package manager, or custom backend. The enquiry form posts to Formspree at `https://formspree.io/f/xrpkypyl`; the public endpoint is not a secret.
+
+## Enquiry form
+
+The form collects a name, email address, phone number, and work enquiry. It requires consent because Formspree processes the submission before forwarding it. Configure the Formspree recipient as `namitaenterprise95@gmail.com` and verify that address in the Formspree account before accepting enquiries. Do not remove the form's processing notice or consent checkbox, and do not put account credentials or API keys in this static site.
 
 ## Preview locally
 
@@ -42,6 +46,7 @@ The public site is hosted with GitHub Pages at [yogiraj-patil.github.io/Namita-E
 - Keep the written address, but do not restore exact map coordinates, pin, directions, or Google Business Profile links without the owner's request.
 - Keep the map generalized around Yerawada to include Shastri Nagar and Nagpur Chawl; do not present its approximate 2 km view as a service-radius claim.
 - Keep license copy to the general licensed-contractor statement supplied by the owner; do not add authorization-scope details.
+- Keep the Formspree processing notice and required consent checkbox with the enquiry form.
 - Do not add unconfirmed phone numbers, emails, hours, license identifiers, project history, customer names, certifications, or service categories.
 - Do not present the license summary graphic as an official government document or seal.
 - Confirm business details with the owner before changing public claims.
