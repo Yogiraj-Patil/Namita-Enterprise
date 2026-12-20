@@ -16,6 +16,7 @@ The license statement is based on information supplied by the business owner and
 ## Project files
 
 - [`index.html`](./index.html) — page content, enquiry form, metadata, map, and structured business data
+- [`sitemap.xml`](./sitemap.xml) — the public page URL for search engine discovery
 - [`styles.css`](./styles.css) — layout, visual design, and responsive styles
 - [`script.js`](./script.js) — accessible mobile navigation behavior
 - [`.github/workflows/pages.yml`](./.github/workflows/pages.yml) — GitHub Pages deployment workflow
@@ -37,6 +38,8 @@ python -m http.server 8000
 Then visit `http://localhost:8000`. The embedded approximate-area map requires an internet connection.
 
 ## Deployment
+
+After deployment, submit `https://yogiraj-patil.github.io/Namita-Enterprise/sitemap.xml` in Google Search Console to help Google discover the page. A sitemap does not guarantee indexing or search ranking.
 
 The public site is hosted with GitHub Pages at [yogiraj-patil.github.io/Namita-Enterprise](https://yogiraj-patil.github.io/Namita-Enterprise/). Pushes to `main` run the workflow in `.github/workflows/pages.yml` and publish the repository root.
 
