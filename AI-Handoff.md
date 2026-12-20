@@ -47,6 +47,10 @@ This is plain HTML, CSS, and JavaScript with no package manager, build step, or 
 - The Pages publishing source is GitHub Actions. It was configured in repository settings. Do not set `enablement: true` on `actions/configure-pages` with the default `GITHUB_TOKEN`; that input requires a separate token with additional permissions.
 - `AI-Handoff.md` belongs on the separate `ai-handoff` branch as requested. Keep it off `main` unless the owner explicitly asks to merge it.
 
+## Push approval
+
+Before every push to GitHub, ask the owner explicitly: “May I push these changes?” A previous approval, a provided repository or form endpoint, or permission to edit files does not authorize a later push. If approval is not given, leave changes local and wait.
+
 ## Local preview and validation
 
 Open `index.html` directly, or run `python -m http.server 8000` from the project directory and visit `http://localhost:8000`. For UI changes, check desktop and mobile layouts, confirm there is no horizontal overflow, and exercise the mobile menu.
