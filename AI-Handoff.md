@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository contains the public business website for Namita Enterprise, a Pune-based electrical contractor. The goal is to describe owner-provided project experience, provide its enquiry email, and show a generalized local area.
+This repository contains the public business website for Namita Enterprise, a Pune-based electrical contractor. The goal is to describe owner-provided project experience, accept customer enquiries, provide the business email, and show a generalized local area.
 
 ## Business context and content boundaries
 
@@ -10,6 +10,8 @@ This repository contains the public business website for Namita Enterprise, a Pu
 - A Google Business Profile informed initial address research. Do not link it from the site because it exposes the exact map pin.
 - Listed address: HV7W+C2F, Mahada Colony, MHBoard, Yerawada, Pune, Maharashtra 411006.
 - Enquiries email supplied by the owner: namitaenterprise95@gmail.com.
+- Enquiry form posts to the public Formspree endpoint `https://formspree.io/f/xrpkypyl`. It collects name, email, phone, and work details; visitors must consent to Formspree processing and forwarding their submission.
+- The Formspree account must have `namitaenterprise95@gmail.com` configured and verified as the recipient. The endpoint is public and is not an API secret; never add account credentials or API keys to this static site.
 - Owner-provided work experience: ZP school maintenance; Gram Panchayat road streetlight repairs; government office wiring; water pump electrical connections; private society and commercial building electrical work; subcontracting with established electrical contractors.
 - Location preference: keep the written address, but omit exact map coordinates, the business pin, direct profile links, and directions links. The map query is a generalized area around Tridal Nagar/Nagpur Chawl, Yerawada, at zoom 15; label it “Shastri Nagar & Nagpur Chawl” and approximately 2 km. This is not a service-radius claim.
 - Google controls map boundary styling. If a red locality boundary appears, the view should include Nagpur Chawl; do not claim the boundary is custom drawn.
@@ -21,20 +23,21 @@ Do not invent project history, customer names, years of experience, certificatio
 
 ## Project structure
 
-- `index.html` holds the single-page content, metadata, postal-address data, contact links, and generalized Google Maps embed.
+- `index.html` holds the single-page content, metadata, postal-address data, Formspree enquiry form, contact links, and generalized Google Maps embed.
 - `styles.css` contains the responsive visual system and layouts.
 - `script.js` controls the mobile navigation menu.
 - `.github/workflows/pages.yml` publishes the repository root to GitHub Pages.
 - `ReadMe.md` on `main` contains setup and deployment notes.
 
-This is plain HTML, CSS, and JavaScript. There is no package manager, build step, backend, form handling, or test suite. Keep the relative asset paths (`./styles.css` and `./script.js`) so the site continues to work at the GitHub Pages project subpath.
+This is plain HTML, CSS, and JavaScript with no package manager, build step, or custom backend. Formspree handles enquiry submissions. Keep the relative asset paths (`./styles.css` and `./script.js`) so the site continues to work at the GitHub Pages project subpath.
 
 ## Design and behavior to preserve
 
 - The visual system uses a warm off-white background, deep green, and lime accent, with inline SVG artwork rather than external stock images.
 - Preserve responsive behavior, semantic headings, visible keyboard focus, reduced-motion support, and accessible labels.
 - The mobile menu must open from its button and close on Escape or when a navigation link is selected.
-- The generalized map embed requires an internet connection. Do not add a contact form unless a real delivery mechanism is implemented.
+- Keep the required Formspree consent checkbox and processing notice with the form. Do not submit fabricated customer details to the live endpoint for testing.
+- The generalized map embed and enquiry form require an internet connection.
 
 ## GitHub Pages and branches
 
@@ -50,4 +53,4 @@ Open `index.html` directly, or run `python -m http.server 8000` from the project
 
 ## Follow-up details to request from the owner
 
-Before adding stronger business claims or more contact paths, ask for current license particulars and confirmation of the Google profile's operating status. Confirm any additional service categories with the owner.
+Before adding stronger business claims or more contact paths, ask for current license particulars and confirmation of the Google profile's operating status. Confirm any additional service categories with the owner, and ensure the Formspree recipient remains verified.
