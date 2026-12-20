@@ -7,7 +7,8 @@ A responsive, single-page website for Namita Enterprise, a Pune-based electrical
 - **Business name:** Namita Enterprise (नमिता एंटरप्राइज)
 - **Location:** HV7W+C2F, Mahada Colony, MHBoard, Yerawada, Pune, Maharashtra 411006
 - **Enquiries:** [namitaenterprise95@gmail.com](mailto:namitaenterprise95@gmail.com)
-- **License scope:** The business owner states that a Government of Maharashtra electrical contractor license authorizes electrical installation work across all voltage levels in the state.
+- **License:** The business states it holds an electrical contractor license issued by the Government of Maharashtra.
+- **Reported work:** ZP school maintenance; Gram Panchayat road streetlight repairs; government office wiring; water pump connections; private society and commercial building electrical work; subcontracting for established electrical contractors.
 - **Map display:** Approximate 2 km Yerawada view centered on Tridal Nagar/Nagpur Chawl, labelled for Shastri Nagar and Nagpur Chawl; exact business pin is omitted.
 
 The license statement is based on information supplied by the business owner and has not been independently verified. No license number, phone number, or opening hours were provided, so the site does not invent or display them. The Google profile showed a “temporarily closed” status when checked on December 20, 2026; confirm the current status with the owner before adding it to the site.
@@ -40,6 +41,7 @@ The public site is hosted with GitHub Pages at [yogiraj-patil.github.io/Namita-E
 - Keep the site responsive and keyboard accessible; preserve visible focus states and the mobile menu's Escape/link-close behavior.
 - Keep the written address, but do not restore exact map coordinates, pin, directions, or Google Business Profile links without the owner's request.
 - Keep the map generalized around Yerawada to include Shastri Nagar and Nagpur Chawl; do not present its approximate 2 km view as a service-radius claim.
+- Keep license copy to the general licensed-contractor statement supplied by the owner; do not add authorization-scope details.
 - Do not add unconfirmed phone numbers, emails, hours, license identifiers, project history, customer names, certifications, or service categories.
 - Do not present the license summary graphic as an official government document or seal.
 - Confirm business details with the owner before changing public claims.
