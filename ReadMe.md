@@ -6,10 +6,11 @@ A responsive, single-page website for Namita Enterprise, a Pune-based electrical
 
 - **Business name:** Namita Enterprise (नमिता एंटरप्राइज)
 - **Location:** HV7W+C2F, Mahada Colony, MHBoard, Yerawada, Pune, Maharashtra 411006
+- **Enquiries:** [namitaenterprise95@gmail.com](mailto:namitaenterprise95@gmail.com)
 - **License scope:** The business owner states that a Government of Maharashtra electrical contractor license authorizes electrical installation work across all voltage levels in the state.
 - **Google Business Profile:** [Namita Enterprise](https://maps.app.goo.gl/HzkLp9QUs9ji294a6)
 
-The license statement is based on information supplied by the business owner and has not been independently verified. No license number, phone number, email address, or opening hours were provided, so the site does not invent or display them. The Google profile showed a “temporarily closed” status when checked on December 20, 2026; confirm the current status with the owner before adding it to the site.
+The license statement is based on information supplied by the business owner and has not been independently verified. No license number, phone number, or opening hours were provided, so the site does not invent or display them. The Google profile showed a “temporarily closed” status when checked on December 20, 2026; confirm the current status with the owner before adding it to the site.
 
 ## Project files
 
