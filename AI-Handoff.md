@@ -9,15 +9,16 @@ This repository contains the public business website for Namita Enterprise, a Pu
 - Business name: Namita Enterprise; Marathi listing name: नमिता एंटरप्राइज.
 - Google Business Profile: https://maps.app.goo.gl/HzkLp9QUs9ji294a6
 - Listed address: HV7W+C2F, Mahada Colony, MHBoard, Yerawada, Pune, Maharashtra 411006.
+- Enquiries email supplied by the owner: namitaenterprise95@gmail.com.
 - The owner states that an electrical contractor license issued by the Government of Maharashtra authorizes Namita Enterprise to perform electrical installation work across all voltage levels in Maharashtra.
-- That license statement has not been independently verified. No license number, copy, expiry date, phone number, email address, or opening hours were supplied.
+- That license statement has not been independently verified. No license number, copy, expiry date, phone number, or opening hours were supplied.
 - The Google profile showed “temporarily closed” when checked on December 20, 2026. The website intentionally omits that status; confirm it with the owner before changing public content.
 
-Do not invent service categories (such as residential, commercial, or industrial work), project history, customer names, years of experience, certifications, contact details, or license particulars. Do not make the license summary graphic look like an official government document or seal.
+Do not invent service categories (such as residential, commercial, or industrial work), project history, customer names, years of experience, certifications, alternative contact details, or license particulars. Use the supplied email for enquiries. Do not make the license summary graphic look like an official government document or seal.
 
 ## Project structure
 
-- `index.html` holds the single-page content, metadata, structured business data, and Google Maps embed.
+- `index.html` holds the single-page content, metadata, structured business data, contact links, and Google Maps embed.
 - `styles.css` contains the responsive visual system and layouts.
 - `script.js` controls the mobile navigation menu.
 - `.github/workflows/pages.yml` publishes the repository root to GitHub Pages.
@@ -46,4 +47,4 @@ Open `index.html` directly, or run `python -m http.server 8000` from the project
 
 ## Follow-up details to request from the owner
 
-Before adding stronger business claims or contact paths, ask for verified contact details, current license particulars, and confirmation of the Google profile's operating status. Confirm any additional service categories with the owner.
+Before adding stronger business claims or more contact paths, ask for current license particulars and confirmation of the Google profile's operating status. Confirm any additional service categories with the owner.
