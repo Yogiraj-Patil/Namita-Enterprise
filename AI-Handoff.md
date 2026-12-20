@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository contains the public business website for Namita Enterprise, a Pune-based electrical contractor. The goal is to explain the firm's owner-provided license scope, provide its enquiry email, and show a generalized local area.
+This repository contains the public business website for Namita Enterprise, a Pune-based electrical contractor. The goal is to describe owner-provided project experience, provide its enquiry email, and show a generalized local area.
 
 ## Business context and content boundaries
 
@@ -10,13 +10,14 @@ This repository contains the public business website for Namita Enterprise, a Pu
 - A Google Business Profile informed initial address research. Do not link it from the site because it exposes the exact map pin.
 - Listed address: HV7W+C2F, Mahada Colony, MHBoard, Yerawada, Pune, Maharashtra 411006.
 - Enquiries email supplied by the owner: namitaenterprise95@gmail.com.
+- Owner-provided work experience: ZP school maintenance; Gram Panchayat road streetlight repairs; government office wiring; water pump electrical connections; private society and commercial building electrical work; subcontracting with established electrical contractors.
 - Location preference: keep the written address, but omit exact map coordinates, the business pin, direct profile links, and directions links. The map query is a generalized area around Tridal Nagar/Nagpur Chawl, Yerawada, at zoom 15; label it “Shastri Nagar & Nagpur Chawl” and approximately 2 km. This is not a service-radius claim.
 - Google controls map boundary styling. If a red locality boundary appears, the view should include Nagpur Chawl; do not claim the boundary is custom drawn.
-- The owner states that an electrical contractor license issued by the Government of Maharashtra authorizes Namita Enterprise to perform electrical installation work across all voltage levels in Maharashtra.
+- The business states it holds an electrical contractor license issued by the Government of Maharashtra. Keep public license copy general; do not describe detailed authorization scope.
 - That license statement has not been independently verified. No license number, copy, expiry date, phone number, or opening hours were supplied.
 - The Google profile showed “temporarily closed” when checked on December 20, 2026. The website intentionally omits that status; confirm it with the owner before changing public content.
 
-Do not invent service categories (such as residential, commercial, or industrial work), project history, customer names, years of experience, certifications, alternative contact details, or license particulars. Use the supplied email for enquiries. Do not restore exact coordinates or profile/directions links without the owner's request. Do not make the license summary graphic look like an official government document or seal.
+Do not invent project history, customer names, years of experience, certifications, alternative contact details, or license particulars. The work categories above were supplied by the owner; do not add unconfirmed ones. Use the supplied email for enquiries. Do not restore exact coordinates or profile/directions links without the owner's request. Do not make the license summary graphic look like an official government document or seal.
 
 ## Project structure
 
