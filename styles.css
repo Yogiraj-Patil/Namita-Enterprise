@@ -169,16 +169,14 @@ svg {
   gap: clamp(20px, 2.8vw, 37px);
 }
 
-.primary-nav a,
-.profile-link {
+.primary-nav a {
   color: #465e5d;
   font-size: 13px;
   font-weight: 600;
   transition: color 160ms ease;
 }
 
-.primary-nav a:hover,
-.profile-link:hover {
+.primary-nav a:hover {
   color: var(--green);
 }
 
@@ -189,14 +187,6 @@ svg {
   gap: 23px;
 }
 
-.profile-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 3px;
-  white-space: nowrap;
-}
-
-.profile-link svg,
 .text-link svg,
 .button svg,
 .footer-top svg {
@@ -945,21 +935,6 @@ svg {
   box-shadow: 0 5px 18px rgba(16, 45, 47, 0.14);
 }
 
-.map-label__pin {
-  display: grid;
-  width: 32px;
-  height: 32px;
-  place-items: center;
-  color: var(--green);
-  background: #e8efdf;
-  border-radius: 50%;
-}
-
-.map-label__pin svg {
-  width: 20px;
-  height: 20px;
-}
-
 .map-label strong,
 .map-label small {
   display: block;
@@ -1253,7 +1228,6 @@ svg {
     gap: 0;
   }
 
-  .profile-link,
   .button--header {
     display: none;
   }
